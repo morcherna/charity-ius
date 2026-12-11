@@ -1,0 +1,1804 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC-000",
+      "document_type": "invoice",
+      "number": "INV-000",
+      "date": "2026-01-01",
+      "amount": "100.00",
+      "masked_counterparty_inn": "MASKED-ORG-000",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-001",
+      "document_type": "invoice",
+      "number": "INV-001",
+      "date": "2026-01-02",
+      "amount": "100.01",
+      "masked_counterparty_inn": "MASKED-ORG-001",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-002",
+      "document_type": "invoice",
+      "number": "INV-002",
+      "date": "2026-01-03",
+      "amount": "100.02",
+      "masked_counterparty_inn": "MASKED-ORG-002",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-003",
+      "document_type": "invoice",
+      "number": "INV-003",
+      "date": "2026-01-04",
+      "amount": "100.03",
+      "masked_counterparty_inn": "MASKED-ORG-003",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-004",
+      "document_type": "invoice",
+      "number": "INV-004",
+      "date": "2026-01-05",
+      "amount": "100.04",
+      "masked_counterparty_inn": "MASKED-ORG-004",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-005",
+      "document_type": "invoice",
+      "number": "INV-005",
+      "date": "2026-01-06",
+      "amount": "100.05",
+      "masked_counterparty_inn": "MASKED-ORG-005",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-006",
+      "document_type": "invoice",
+      "number": "INV-006",
+      "date": "2026-01-07",
+      "amount": "100.06",
+      "masked_counterparty_inn": "MASKED-ORG-006",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-007",
+      "document_type": "invoice",
+      "number": "INV-007",
+      "date": "2026-01-08",
+      "amount": "100.07",
+      "masked_counterparty_inn": "MASKED-ORG-007",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-008",
+      "document_type": "invoice",
+      "number": "INV-008",
+      "date": "2026-01-09",
+      "amount": "100.08",
+      "masked_counterparty_inn": "MASKED-ORG-008",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-009",
+      "document_type": "invoice",
+      "number": "INV-009",
+      "date": "2026-01-10",
+      "amount": "100.09",
+      "masked_counterparty_inn": "MASKED-ORG-009",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-010",
+      "document_type": "invoice",
+      "number": "INV-010",
+      "date": "2026-01-11",
+      "amount": "100.10",
+      "masked_counterparty_inn": "MASKED-ORG-010",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-011",
+      "document_type": "invoice",
+      "number": "INV-011",
+      "date": "2026-01-12",
+      "amount": "100.11",
+      "masked_counterparty_inn": "MASKED-ORG-011",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-012",
+      "document_type": "invoice",
+      "number": "INV-012",
+      "date": "2026-01-13",
+      "amount": "100.12",
+      "masked_counterparty_inn": "MASKED-ORG-012",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-013",
+      "document_type": "invoice",
+      "number": "INV-013",
+      "date": "2026-01-14",
+      "amount": "100.13",
+      "masked_counterparty_inn": "MASKED-ORG-013",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-014",
+      "document_type": "invoice",
+      "number": "INV-014",
+      "date": "2026-01-15",
+      "amount": "100.14",
+      "masked_counterparty_inn": "MASKED-ORG-014",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-015",
+      "document_type": "invoice",
+      "number": "INV-015",
+      "date": "2026-01-16",
+      "amount": "100.15",
+      "masked_counterparty_inn": "MASKED-ORG-015",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-016",
+      "document_type": "invoice",
+      "number": "INV-016",
+      "date": "2026-01-17",
+      "amount": "100.16",
+      "masked_counterparty_inn": "MASKED-ORG-016",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-017",
+      "document_type": "invoice",
+      "number": "INV-017",
+      "date": "2026-01-18",
+      "amount": "100.17",
+      "masked_counterparty_inn": "MASKED-ORG-017",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-018",
+      "document_type": "invoice",
+      "number": "INV-018",
+      "date": "2026-01-19",
+      "amount": "100.18",
+      "masked_counterparty_inn": "MASKED-ORG-018",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-019",
+      "document_type": "invoice",
+      "number": "INV-019",
+      "date": "2026-01-20",
+      "amount": "100.19",
+      "masked_counterparty_inn": "MASKED-ORG-019",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-020",
+      "document_type": "invoice",
+      "number": "INV-020",
+      "date": "2026-01-21",
+      "amount": "200.00",
+      "masked_counterparty_inn": "MASKED-ORG-020",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-021",
+      "document_type": "invoice",
+      "number": "INV-021",
+      "date": "2026-01-22",
+      "amount": "200.01",
+      "masked_counterparty_inn": "MASKED-ORG-021",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-022",
+      "document_type": "invoice",
+      "number": "INV-022",
+      "date": "2026-01-23",
+      "amount": "200.02",
+      "masked_counterparty_inn": "MASKED-ORG-022",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-023",
+      "document_type": "invoice",
+      "number": "INV-023",
+      "date": "2026-01-24",
+      "amount": "200.03",
+      "masked_counterparty_inn": "MASKED-ORG-023",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-024",
+      "document_type": "invoice",
+      "number": "INV-024",
+      "date": "2026-01-25",
+      "amount": "200.04",
+      "masked_counterparty_inn": "MASKED-ORG-024",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-025",
+      "document_type": "invoice",
+      "number": "INV-025",
+      "date": "2026-01-26",
+      "amount": "200.05",
+      "masked_counterparty_inn": "MASKED-ORG-025",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-026",
+      "document_type": "invoice",
+      "number": "INV-026",
+      "date": "2026-01-27",
+      "amount": "200.06",
+      "masked_counterparty_inn": "MASKED-ORG-026",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-027",
+      "document_type": "invoice",
+      "number": "INV-027",
+      "date": "2026-01-28",
+      "amount": "200.07",
+      "masked_counterparty_inn": "MASKED-ORG-027",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-028",
+      "document_type": "invoice",
+      "number": "INV-028",
+      "date": "2026-01-29",
+      "amount": "200.08",
+      "masked_counterparty_inn": "MASKED-ORG-028",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-029",
+      "document_type": "invoice",
+      "number": "INV-029",
+      "date": "2026-01-30",
+      "amount": "200.09",
+      "masked_counterparty_inn": "MASKED-ORG-029",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-030",
+      "document_type": "invoice",
+      "number": "INV-030",
+      "date": "2026-01-31",
+      "amount": "200.10",
+      "masked_counterparty_inn": "MASKED-ORG-030",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-031",
+      "document_type": "invoice",
+      "number": "INV-031",
+      "date": "2026-02-01",
+      "amount": "200.11",
+      "masked_counterparty_inn": "MASKED-ORG-031",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-032",
+      "document_type": "invoice",
+      "number": "INV-032",
+      "date": "2026-02-02",
+      "amount": "200.12",
+      "masked_counterparty_inn": "MASKED-ORG-032",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-033",
+      "document_type": "invoice",
+      "number": "INV-033",
+      "date": "2026-02-03",
+      "amount": "200.13",
+      "masked_counterparty_inn": "MASKED-ORG-033",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-034",
+      "document_type": "invoice",
+      "number": "INV-034",
+      "date": "2026-02-04",
+      "amount": "200.14",
+      "masked_counterparty_inn": "MASKED-ORG-034",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-035",
+      "document_type": "invoice",
+      "number": "INV-035",
+      "date": "2026-02-05",
+      "amount": "200.15",
+      "masked_counterparty_inn": "MASKED-ORG-035",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-036",
+      "document_type": "invoice",
+      "number": "INV-036",
+      "date": "2026-02-06",
+      "amount": "200.16",
+      "masked_counterparty_inn": "MASKED-ORG-036",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-037",
+      "document_type": "invoice",
+      "number": "INV-037",
+      "date": "2026-02-07",
+      "amount": "200.17",
+      "masked_counterparty_inn": "MASKED-ORG-037",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-038",
+      "document_type": "invoice",
+      "number": "INV-038",
+      "date": "2026-02-08",
+      "amount": "200.18",
+      "masked_counterparty_inn": "MASKED-ORG-038",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-039",
+      "document_type": "invoice",
+      "number": "INV-039",
+      "date": "2026-02-09",
+      "amount": "200.19",
+      "masked_counterparty_inn": "MASKED-ORG-039",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-040",
+      "document_type": "invoice",
+      "number": "INV-040",
+      "date": "2026-02-10",
+      "amount": "200.20",
+      "masked_counterparty_inn": "MASKED-ORG-040",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-041",
+      "document_type": "invoice",
+      "number": "INV-041",
+      "date": "2026-02-11",
+      "amount": "200.21",
+      "masked_counterparty_inn": "MASKED-ORG-041",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-042",
+      "document_type": "invoice",
+      "number": "INV-042",
+      "date": "2026-02-12",
+      "amount": "200.22",
+      "masked_counterparty_inn": "MASKED-ORG-042",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-043",
+      "document_type": "invoice",
+      "number": "INV-043",
+      "date": "2026-02-13",
+      "amount": "200.23",
+      "masked_counterparty_inn": "MASKED-ORG-043",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-044",
+      "document_type": "invoice",
+      "number": "INV-044",
+      "date": "2026-02-14",
+      "amount": "200.24",
+      "masked_counterparty_inn": "MASKED-ORG-044",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-045",
+      "document_type": "invoice",
+      "number": "INV-045",
+      "date": "2026-02-15",
+      "amount": "200.25",
+      "masked_counterparty_inn": "MASKED-ORG-045",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-046",
+      "document_type": "invoice",
+      "number": "INV-046",
+      "date": "2026-02-16",
+      "amount": "200.26",
+      "masked_counterparty_inn": "MASKED-ORG-046",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-047",
+      "document_type": "invoice",
+      "number": "INV-047",
+      "date": "2026-02-17",
+      "amount": "200.27",
+      "masked_counterparty_inn": "MASKED-ORG-047",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-048",
+      "document_type": "invoice",
+      "number": "INV-048",
+      "date": "2026-02-18",
+      "amount": "200.28",
+      "masked_counterparty_inn": "MASKED-ORG-048",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-049",
+      "document_type": "invoice",
+      "number": "INV-049",
+      "date": "2026-02-19",
+      "amount": "200.29",
+      "masked_counterparty_inn": "MASKED-ORG-049",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-050",
+      "document_type": "invoice",
+      "number": "INV-050",
+      "date": "2026-02-20",
+      "amount": "200.30",
+      "masked_counterparty_inn": "MASKED-ORG-050",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-051",
+      "document_type": "invoice",
+      "number": "INV-051",
+      "date": "2026-02-21",
+      "amount": "200.31",
+      "masked_counterparty_inn": "MASKED-ORG-051",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-052",
+      "document_type": "invoice",
+      "number": "INV-052",
+      "date": "2026-02-22",
+      "amount": "200.32",
+      "masked_counterparty_inn": "MASKED-ORG-052",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-053",
+      "document_type": "invoice",
+      "number": "INV-053",
+      "date": "2026-02-23",
+      "amount": "200.33",
+      "masked_counterparty_inn": "MASKED-ORG-053",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-054",
+      "document_type": "invoice",
+      "number": "INV-054",
+      "date": "2026-02-24",
+      "amount": "200.34",
+      "masked_counterparty_inn": "MASKED-ORG-054",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-055",
+      "document_type": "invoice",
+      "number": "INV-055",
+      "date": "2026-02-25",
+      "amount": "200.35",
+      "masked_counterparty_inn": "MASKED-ORG-055",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-056",
+      "document_type": "invoice",
+      "number": "INV-056",
+      "date": "2026-02-26",
+      "amount": "200.36",
+      "masked_counterparty_inn": "MASKED-ORG-056",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-057",
+      "document_type": "invoice",
+      "number": "INV-057",
+      "date": "2026-02-27",
+      "amount": "200.37",
+      "masked_counterparty_inn": "MASKED-ORG-057",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-058",
+      "document_type": "invoice",
+      "number": "INV-058",
+      "date": "2026-02-28",
+      "amount": "200.38",
+      "masked_counterparty_inn": "MASKED-ORG-058",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-059",
+      "document_type": "invoice",
+      "number": "INV-059",
+      "date": "2026-03-01",
+      "amount": "200.39",
+      "masked_counterparty_inn": "MASKED-ORG-059",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-060",
+      "document_type": "invoice",
+      "number": "INV-060",
+      "date": "2026-03-02",
+      "amount": "200.40",
+      "masked_counterparty_inn": "MASKED-ORG-060",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-061",
+      "document_type": "invoice",
+      "number": "INV-061",
+      "date": "2026-03-03",
+      "amount": "200.41",
+      "masked_counterparty_inn": "MASKED-ORG-061",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-062",
+      "document_type": "invoice",
+      "number": "INV-062",
+      "date": "2026-03-04",
+      "amount": "200.42",
+      "masked_counterparty_inn": "MASKED-ORG-062",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-063",
+      "document_type": "invoice",
+      "number": "INV-063",
+      "date": "2026-03-05",
+      "amount": "200.43",
+      "masked_counterparty_inn": "MASKED-ORG-063",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-064",
+      "document_type": "invoice",
+      "number": "INV-064",
+      "date": "2026-03-06",
+      "amount": "200.44",
+      "masked_counterparty_inn": "MASKED-ORG-064",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-065",
+      "document_type": "invoice",
+      "number": "INV-065",
+      "date": "2026-03-07",
+      "amount": "200.45",
+      "masked_counterparty_inn": "MASKED-ORG-065",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-066",
+      "document_type": "invoice",
+      "number": "INV-066",
+      "date": "2026-03-08",
+      "amount": "200.46",
+      "masked_counterparty_inn": "MASKED-ORG-066",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-067",
+      "document_type": "invoice",
+      "number": "INV-067",
+      "date": "2026-03-09",
+      "amount": "200.47",
+      "masked_counterparty_inn": "MASKED-ORG-067",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-068",
+      "document_type": "invoice",
+      "number": "INV-068",
+      "date": "2026-03-10",
+      "amount": "200.48",
+      "masked_counterparty_inn": "MASKED-ORG-068",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-069",
+      "document_type": "invoice",
+      "number": "INV-069",
+      "date": "2026-03-11",
+      "amount": "200.49",
+      "masked_counterparty_inn": "MASKED-ORG-069",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-070",
+      "document_type": "invoice",
+      "number": "INV-070",
+      "date": "2026-03-12",
+      "amount": "200.50",
+      "masked_counterparty_inn": "MASKED-ORG-070",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-071",
+      "document_type": "invoice",
+      "number": "INV-071",
+      "date": "2026-03-13",
+      "amount": "200.51",
+      "masked_counterparty_inn": "MASKED-ORG-071",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-072",
+      "document_type": "invoice",
+      "number": "INV-072",
+      "date": "2026-03-14",
+      "amount": "200.52",
+      "masked_counterparty_inn": "MASKED-ORG-072",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-073",
+      "document_type": "invoice",
+      "number": "INV-073",
+      "date": "2026-03-15",
+      "amount": "200.53",
+      "masked_counterparty_inn": "MASKED-ORG-073",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-074",
+      "document_type": "invoice",
+      "number": "INV-074",
+      "date": "2026-03-16",
+      "amount": "200.54",
+      "masked_counterparty_inn": "MASKED-ORG-074",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-075",
+      "document_type": "invoice",
+      "number": "INV-075",
+      "date": "2026-03-17",
+      "amount": "200.55",
+      "masked_counterparty_inn": "MASKED-ORG-075",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-076",
+      "document_type": "invoice",
+      "number": "INV-076",
+      "date": "2026-03-18",
+      "amount": "200.56",
+      "masked_counterparty_inn": "MASKED-ORG-076",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-077",
+      "document_type": "invoice",
+      "number": "INV-077",
+      "date": "2026-03-19",
+      "amount": "200.57",
+      "masked_counterparty_inn": "MASKED-ORG-077",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-078",
+      "document_type": "invoice",
+      "number": "INV-078",
+      "date": "2026-03-20",
+      "amount": "200.58",
+      "masked_counterparty_inn": "MASKED-ORG-078",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-079",
+      "document_type": "invoice",
+      "number": "INV-079",
+      "date": "2026-03-21",
+      "amount": "200.59",
+      "masked_counterparty_inn": "MASKED-ORG-079",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-080",
+      "document_type": "invoice",
+      "number": "INV-080",
+      "date": "2026-03-22",
+      "amount": "200.60",
+      "masked_counterparty_inn": "MASKED-ORG-080",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-081",
+      "document_type": "invoice",
+      "number": "INV-081",
+      "date": "2026-03-23",
+      "amount": "200.61",
+      "masked_counterparty_inn": "MASKED-ORG-081",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-082",
+      "document_type": "invoice",
+      "number": "INV-082",
+      "date": "2026-03-24",
+      "amount": "200.62",
+      "masked_counterparty_inn": "MASKED-ORG-082",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-083",
+      "document_type": "invoice",
+      "number": "INV-083",
+      "date": "2026-03-25",
+      "amount": "200.63",
+      "masked_counterparty_inn": "MASKED-ORG-083",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-084",
+      "document_type": "invoice",
+      "number": "INV-084",
+      "date": "2026-03-26",
+      "amount": "200.64",
+      "masked_counterparty_inn": "MASKED-ORG-084",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-085",
+      "document_type": "invoice",
+      "number": "INV-085",
+      "date": "2026-03-27",
+      "amount": "200.65",
+      "masked_counterparty_inn": "MASKED-ORG-085",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-086",
+      "document_type": "invoice",
+      "number": "INV-086",
+      "date": "2026-03-28",
+      "amount": "200.66",
+      "masked_counterparty_inn": "MASKED-ORG-086",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-087",
+      "document_type": "invoice",
+      "number": "INV-087",
+      "date": "2026-03-29",
+      "amount": "200.67",
+      "masked_counterparty_inn": "MASKED-ORG-087",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-088",
+      "document_type": "invoice",
+      "number": "INV-088",
+      "date": "2026-03-30",
+      "amount": "200.68",
+      "masked_counterparty_inn": "MASKED-ORG-088",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-089",
+      "document_type": "invoice",
+      "number": "INV-089",
+      "date": "2026-03-31",
+      "amount": "200.69",
+      "masked_counterparty_inn": "MASKED-ORG-089",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-090",
+      "document_type": "invoice",
+      "number": "INV-090",
+      "date": "2026-04-01",
+      "amount": "200.70",
+      "masked_counterparty_inn": "MASKED-ORG-090",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-091",
+      "document_type": "invoice",
+      "number": "INV-091",
+      "date": "2026-04-02",
+      "amount": "200.71",
+      "masked_counterparty_inn": "MASKED-ORG-091",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-092",
+      "document_type": "invoice",
+      "number": "INV-092",
+      "date": "2026-04-03",
+      "amount": "200.72",
+      "masked_counterparty_inn": "MASKED-ORG-092",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-093",
+      "document_type": "invoice",
+      "number": "INV-093",
+      "date": "2026-04-04",
+      "amount": "200.73",
+      "masked_counterparty_inn": "MASKED-ORG-093",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-094",
+      "document_type": "invoice",
+      "number": "INV-094",
+      "date": "2026-04-05",
+      "amount": "200.74",
+      "masked_counterparty_inn": "MASKED-ORG-094",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-095",
+      "document_type": "invoice",
+      "number": "INV-095",
+      "date": "2026-04-06",
+      "amount": "200.75",
+      "masked_counterparty_inn": "MASKED-ORG-095",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-096",
+      "document_type": "invoice",
+      "number": "INV-096",
+      "date": "2026-04-07",
+      "amount": "200.76",
+      "masked_counterparty_inn": "MASKED-ORG-096",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-097",
+      "document_type": "invoice",
+      "number": "INV-097",
+      "date": "2026-04-08",
+      "amount": "200.77",
+      "masked_counterparty_inn": "MASKED-ORG-097",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-098",
+      "document_type": "invoice",
+      "number": "INV-098",
+      "date": "2026-04-09",
+      "amount": "200.78",
+      "masked_counterparty_inn": "MASKED-ORG-098",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-099",
+      "document_type": "invoice",
+      "number": "INV-099",
+      "date": "2026-04-10",
+      "amount": "200.79",
+      "masked_counterparty_inn": "MASKED-ORG-099",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-100",
+      "document_type": "invoice",
+      "number": "INV-100",
+      "date": "2026-04-11",
+      "amount": "200.80",
+      "masked_counterparty_inn": "MASKED-ORG-100",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-101",
+      "document_type": "invoice",
+      "number": "INV-101",
+      "date": "2026-04-12",
+      "amount": "200.81",
+      "masked_counterparty_inn": "MASKED-ORG-101",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-102",
+      "document_type": "invoice",
+      "number": "INV-102",
+      "date": "2026-04-13",
+      "amount": "200.82",
+      "masked_counterparty_inn": "MASKED-ORG-102",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-103",
+      "document_type": "invoice",
+      "number": "INV-103",
+      "date": "2026-04-14",
+      "amount": "200.83",
+      "masked_counterparty_inn": "MASKED-ORG-103",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-104",
+      "document_type": "invoice",
+      "number": "INV-104",
+      "date": "2026-04-15",
+      "amount": "200.84",
+      "masked_counterparty_inn": "MASKED-ORG-104",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-105",
+      "document_type": "invoice",
+      "number": "INV-105",
+      "date": "2026-04-16",
+      "amount": "200.85",
+      "masked_counterparty_inn": "MASKED-ORG-105",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-106",
+      "document_type": "invoice",
+      "number": "INV-106",
+      "date": "2026-04-17",
+      "amount": "200.86",
+      "masked_counterparty_inn": "MASKED-ORG-106",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-107",
+      "document_type": "invoice",
+      "number": "INV-107",
+      "date": "2026-04-18",
+      "amount": "200.87",
+      "masked_counterparty_inn": "MASKED-ORG-107",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-108",
+      "document_type": "invoice",
+      "number": "INV-108",
+      "date": "2026-04-19",
+      "amount": "200.88",
+      "masked_counterparty_inn": "MASKED-ORG-108",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-109",
+      "document_type": "invoice",
+      "number": "INV-109",
+      "date": "2026-04-20",
+      "amount": "200.89",
+      "masked_counterparty_inn": "MASKED-ORG-109",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-110",
+      "document_type": "invoice",
+      "number": "INV-110",
+      "date": "2026-04-21",
+      "amount": "300.00",
+      "masked_counterparty_inn": "MASKED-ORG-110",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-111",
+      "document_type": "invoice",
+      "number": "INV-111",
+      "date": "2026-04-22",
+      "amount": "300.01",
+      "masked_counterparty_inn": "MASKED-ORG-111",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-112",
+      "document_type": "invoice",
+      "number": "INV-112",
+      "date": "2026-04-23",
+      "amount": "300.02",
+      "masked_counterparty_inn": "MASKED-ORG-112",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-113",
+      "document_type": "invoice",
+      "number": "INV-113",
+      "date": "2026-04-24",
+      "amount": "300.03",
+      "masked_counterparty_inn": "MASKED-ORG-113",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-114",
+      "document_type": "invoice",
+      "number": "INV-114",
+      "date": "2026-04-25",
+      "amount": "300.04",
+      "masked_counterparty_inn": "MASKED-ORG-114",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-115",
+      "document_type": "invoice",
+      "number": "INV-115",
+      "date": "2026-04-26",
+      "amount": "300.05",
+      "masked_counterparty_inn": "MASKED-ORG-115",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-116",
+      "document_type": "invoice",
+      "number": "INV-116",
+      "date": "2026-04-27",
+      "amount": "300.06",
+      "masked_counterparty_inn": "MASKED-ORG-116",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-117",
+      "document_type": "invoice",
+      "number": "INV-117",
+      "date": "2026-04-28",
+      "amount": "300.07",
+      "masked_counterparty_inn": "MASKED-ORG-117",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-118",
+      "document_type": "invoice",
+      "number": "INV-118",
+      "date": "2026-04-29",
+      "amount": "300.08",
+      "masked_counterparty_inn": "MASKED-ORG-118",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-119",
+      "document_type": "invoice",
+      "number": "INV-119",
+      "date": "2026-04-30",
+      "amount": "300.09",
+      "masked_counterparty_inn": "MASKED-ORG-119",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-120",
+      "document_type": "invoice",
+      "number": "INV-120",
+      "date": "2026-05-01",
+      "amount": "300.10",
+      "masked_counterparty_inn": "MASKED-ORG-120",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-121",
+      "document_type": "invoice",
+      "number": "INV-121",
+      "date": "2026-05-02",
+      "amount": "300.11",
+      "masked_counterparty_inn": "MASKED-ORG-121",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-122",
+      "document_type": "invoice",
+      "number": "INV-122",
+      "date": "2026-05-03",
+      "amount": "300.12",
+      "masked_counterparty_inn": "MASKED-ORG-122",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-123",
+      "document_type": "invoice",
+      "number": "INV-123",
+      "date": "2026-05-04",
+      "amount": "300.13",
+      "masked_counterparty_inn": "MASKED-ORG-123",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-124",
+      "document_type": "invoice",
+      "number": "INV-124",
+      "date": "2026-05-05",
+      "amount": "300.14",
+      "masked_counterparty_inn": "MASKED-ORG-124",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-125",
+      "document_type": "invoice",
+      "number": "INV-125",
+      "date": "2026-05-06",
+      "amount": "300.15",
+      "masked_counterparty_inn": "MASKED-ORG-125",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-126",
+      "document_type": "invoice",
+      "number": "INV-126",
+      "date": "2026-05-07",
+      "amount": "300.16",
+      "masked_counterparty_inn": "MASKED-ORG-126",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-127",
+      "document_type": "invoice",
+      "number": "INV-127",
+      "date": "2026-05-08",
+      "amount": "300.17",
+      "masked_counterparty_inn": "MASKED-ORG-127",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-128",
+      "document_type": "invoice",
+      "number": "INV-128",
+      "date": "2026-05-09",
+      "amount": "300.18",
+      "masked_counterparty_inn": "MASKED-ORG-128",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-129",
+      "document_type": "invoice",
+      "number": "INV-129",
+      "date": "2026-05-10",
+      "amount": "300.19",
+      "masked_counterparty_inn": "MASKED-ORG-129",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-130",
+      "document_type": "invoice",
+      "number": "INV-130",
+      "date": "2026-05-11",
+      "amount": "300.20",
+      "masked_counterparty_inn": "MASKED-ORG-130",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-131",
+      "document_type": "invoice",
+      "number": "INV-131",
+      "date": "2026-05-12",
+      "amount": "300.21",
+      "masked_counterparty_inn": "MASKED-ORG-131",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-132",
+      "document_type": "invoice",
+      "number": "INV-132",
+      "date": "2026-05-13",
+      "amount": "300.22",
+      "masked_counterparty_inn": "MASKED-ORG-132",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-133",
+      "document_type": "invoice",
+      "number": "INV-133",
+      "date": "2026-05-14",
+      "amount": "300.23",
+      "masked_counterparty_inn": "MASKED-ORG-133",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-134",
+      "document_type": "invoice",
+      "number": "INV-134",
+      "date": "2026-05-15",
+      "amount": "300.24",
+      "masked_counterparty_inn": "MASKED-ORG-134",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-135",
+      "document_type": "invoice",
+      "number": "INV-135",
+      "date": "2026-05-16",
+      "amount": "300.25",
+      "masked_counterparty_inn": "MASKED-ORG-135",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-136",
+      "document_type": "invoice",
+      "number": "INV-136",
+      "date": "2026-05-17",
+      "amount": "300.26",
+      "masked_counterparty_inn": "MASKED-ORG-136",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-137",
+      "document_type": "invoice",
+      "number": "INV-137",
+      "date": "2026-05-18",
+      "amount": "300.27",
+      "masked_counterparty_inn": "MASKED-ORG-137",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-138",
+      "document_type": "invoice",
+      "number": "INV-138",
+      "date": "2026-05-19",
+      "amount": "300.28",
+      "masked_counterparty_inn": "MASKED-ORG-138",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-139",
+      "document_type": "invoice",
+      "number": "INV-139",
+      "date": "2026-05-20",
+      "amount": "300.29",
+      "masked_counterparty_inn": "MASKED-ORG-139",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-140",
+      "document_type": "invoice",
+      "number": "INV-140",
+      "date": "2026-05-21",
+      "amount": "300.30",
+      "masked_counterparty_inn": "MASKED-ORG-140",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-141",
+      "document_type": "invoice",
+      "number": "INV-141",
+      "date": "2026-05-22",
+      "amount": "300.31",
+      "masked_counterparty_inn": "MASKED-ORG-141",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-142",
+      "document_type": "invoice",
+      "number": "INV-142",
+      "date": "2026-05-23",
+      "amount": "300.32",
+      "masked_counterparty_inn": "MASKED-ORG-142",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-143",
+      "document_type": "invoice",
+      "number": "INV-143",
+      "date": "2026-05-24",
+      "amount": "300.33",
+      "masked_counterparty_inn": "MASKED-ORG-143",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-144",
+      "document_type": "invoice",
+      "number": "INV-144",
+      "date": "2026-05-25",
+      "amount": "300.34",
+      "masked_counterparty_inn": "MASKED-ORG-144",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-145",
+      "document_type": "invoice",
+      "number": "INV-145",
+      "date": "2026-05-26",
+      "amount": "300.35",
+      "masked_counterparty_inn": "MASKED-ORG-145",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-146",
+      "document_type": "invoice",
+      "number": "INV-146",
+      "date": "2026-05-27",
+      "amount": "300.36",
+      "masked_counterparty_inn": "MASKED-ORG-146",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-147",
+      "document_type": "invoice",
+      "number": "INV-147",
+      "date": "2026-05-28",
+      "amount": "300.37",
+      "masked_counterparty_inn": "MASKED-ORG-147",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-148",
+      "document_type": "invoice",
+      "number": "INV-148",
+      "date": "2026-05-29",
+      "amount": "300.38",
+      "masked_counterparty_inn": "MASKED-ORG-148",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-149",
+      "document_type": "invoice",
+      "number": "INV-149",
+      "date": "2026-05-30",
+      "amount": "300.39",
+      "masked_counterparty_inn": "MASKED-ORG-149",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-150",
+      "document_type": "invoice",
+      "number": "INV-150",
+      "date": "2026-05-31",
+      "amount": "300.40",
+      "masked_counterparty_inn": "MASKED-ORG-150",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-151",
+      "document_type": "invoice",
+      "number": "INV-151",
+      "date": "2026-06-01",
+      "amount": "300.41",
+      "masked_counterparty_inn": "MASKED-ORG-151",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-152",
+      "document_type": "invoice",
+      "number": "INV-152",
+      "date": "2026-06-02",
+      "amount": "300.42",
+      "masked_counterparty_inn": "MASKED-ORG-152",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-153",
+      "document_type": "invoice",
+      "number": "INV-153",
+      "date": "2026-06-03",
+      "amount": "300.43",
+      "masked_counterparty_inn": "MASKED-ORG-153",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-154",
+      "document_type": "invoice",
+      "number": "INV-154",
+      "date": "2026-06-04",
+      "amount": "300.44",
+      "masked_counterparty_inn": "MASKED-ORG-154",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-155",
+      "document_type": "invoice",
+      "number": "INV-155",
+      "date": "2026-06-05",
+      "amount": "300.45",
+      "masked_counterparty_inn": "MASKED-ORG-155",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-156",
+      "document_type": "invoice",
+      "number": "INV-156",
+      "date": "2026-06-06",
+      "amount": "300.46",
+      "masked_counterparty_inn": "MASKED-ORG-156",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-157",
+      "document_type": "invoice",
+      "number": "INV-157",
+      "date": "2026-06-07",
+      "amount": "300.47",
+      "masked_counterparty_inn": "MASKED-ORG-157",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-158",
+      "document_type": "invoice",
+      "number": "INV-158",
+      "date": "2026-06-08",
+      "amount": "300.48",
+      "masked_counterparty_inn": "MASKED-ORG-158",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-159",
+      "document_type": "invoice",
+      "number": "INV-159",
+      "date": "2026-06-09",
+      "amount": "300.49",
+      "masked_counterparty_inn": "MASKED-ORG-159",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-160",
+      "document_type": "invoice",
+      "number": "INV-160",
+      "date": "2026-06-10",
+      "amount": "300.50",
+      "masked_counterparty_inn": "MASKED-ORG-160",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-161",
+      "document_type": "invoice",
+      "number": "INV-161",
+      "date": "2026-06-11",
+      "amount": "300.51",
+      "masked_counterparty_inn": "MASKED-ORG-161",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-162",
+      "document_type": "invoice",
+      "number": "INV-162",
+      "date": "2026-06-12",
+      "amount": "300.52",
+      "masked_counterparty_inn": "MASKED-ORG-162",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-163",
+      "document_type": "invoice",
+      "number": "INV-163",
+      "date": "2026-06-13",
+      "amount": "300.53",
+      "masked_counterparty_inn": "MASKED-ORG-163",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-164",
+      "document_type": "invoice",
+      "number": "INV-164",
+      "date": "2026-06-14",
+      "amount": "300.54",
+      "masked_counterparty_inn": "MASKED-ORG-164",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-165",
+      "document_type": "invoice",
+      "number": "INV-165",
+      "date": "2026-06-15",
+      "amount": "300.55",
+      "masked_counterparty_inn": "MASKED-ORG-165",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-166",
+      "document_type": "invoice",
+      "number": "INV-166",
+      "date": "2026-06-16",
+      "amount": "300.56",
+      "masked_counterparty_inn": "MASKED-ORG-166",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-167",
+      "document_type": "invoice",
+      "number": "INV-167",
+      "date": "2026-06-17",
+      "amount": "300.57",
+      "masked_counterparty_inn": "MASKED-ORG-167",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-168",
+      "document_type": "invoice",
+      "number": "INV-168",
+      "date": "2026-06-18",
+      "amount": "300.58",
+      "masked_counterparty_inn": "MASKED-ORG-168",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-169",
+      "document_type": "invoice",
+      "number": "INV-169",
+      "date": "2026-06-19",
+      "amount": "300.59",
+      "masked_counterparty_inn": "MASKED-ORG-169",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-170",
+      "document_type": "invoice",
+      "number": "INV-170",
+      "date": "2026-06-20",
+      "amount": "500.00",
+      "masked_counterparty_inn": "MASKED-ORG-170",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-171",
+      "document_type": "invoice",
+      "number": "INV-171",
+      "date": "2026-06-21",
+      "amount": "500.01",
+      "masked_counterparty_inn": "MASKED-ORG-171",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-172",
+      "document_type": "invoice",
+      "number": "INV-172",
+      "date": "2026-06-22",
+      "amount": "500.02",
+      "masked_counterparty_inn": "MASKED-ORG-172",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-173",
+      "document_type": "invoice",
+      "number": "INV-173",
+      "date": "2026-06-23",
+      "amount": "500.03",
+      "masked_counterparty_inn": "MASKED-ORG-173",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-174",
+      "document_type": "invoice",
+      "number": "INV-174",
+      "date": "2026-06-24",
+      "amount": "500.04",
+      "masked_counterparty_inn": "MASKED-ORG-174",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-175",
+      "document_type": "invoice",
+      "number": "INV-175",
+      "date": "2026-06-25",
+      "amount": "500.05",
+      "masked_counterparty_inn": "MASKED-ORG-175",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-176",
+      "document_type": "invoice",
+      "number": "INV-176",
+      "date": "2026-06-26",
+      "amount": "500.06",
+      "masked_counterparty_inn": "MASKED-ORG-176",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-177",
+      "document_type": "invoice",
+      "number": "INV-177",
+      "date": "2026-06-27",
+      "amount": "500.07",
+      "masked_counterparty_inn": "MASKED-ORG-177",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-178",
+      "document_type": "invoice",
+      "number": "INV-178",
+      "date": "2026-06-28",
+      "amount": "500.08",
+      "masked_counterparty_inn": "MASKED-ORG-178",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-179",
+      "document_type": "invoice",
+      "number": "INV-179",
+      "date": "2026-06-29",
+      "amount": "500.09",
+      "masked_counterparty_inn": "MASKED-ORG-179",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-180",
+      "document_type": "invoice",
+      "number": "INV-180",
+      "date": "2026-06-30",
+      "amount": "500.10",
+      "masked_counterparty_inn": "MASKED-ORG-180",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-181",
+      "document_type": "invoice",
+      "number": "INV-181",
+      "date": "2026-07-01",
+      "amount": "500.11",
+      "masked_counterparty_inn": "MASKED-ORG-181",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-182",
+      "document_type": "invoice",
+      "number": "INV-182",
+      "date": "2026-07-02",
+      "amount": "500.12",
+      "masked_counterparty_inn": "MASKED-ORG-182",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-183",
+      "document_type": "invoice",
+      "number": "INV-183",
+      "date": "2026-07-03",
+      "amount": "500.13",
+      "masked_counterparty_inn": "MASKED-ORG-183",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-184",
+      "document_type": "invoice",
+      "number": "INV-184",
+      "date": "2026-07-04",
+      "amount": "500.14",
+      "masked_counterparty_inn": "MASKED-ORG-184",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-185",
+      "document_type": "invoice",
+      "number": "INV-185",
+      "date": "2026-07-05",
+      "amount": "500.15",
+      "masked_counterparty_inn": "MASKED-ORG-185",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-186",
+      "document_type": "invoice",
+      "number": "INV-186",
+      "date": "2026-07-06",
+      "amount": "500.16",
+      "masked_counterparty_inn": "MASKED-ORG-186",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-187",
+      "document_type": "invoice",
+      "number": "INV-187",
+      "date": "2026-07-07",
+      "amount": "500.17",
+      "masked_counterparty_inn": "MASKED-ORG-187",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-188",
+      "document_type": "invoice",
+      "number": "INV-188",
+      "date": "2026-07-08",
+      "amount": "500.18",
+      "masked_counterparty_inn": "MASKED-ORG-188",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-189",
+      "document_type": "invoice",
+      "number": "INV-189",
+      "date": "2026-07-09",
+      "amount": "500.19",
+      "masked_counterparty_inn": "MASKED-ORG-189",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-190",
+      "document_type": "invoice",
+      "number": "INV-190",
+      "date": "2026-07-10",
+      "amount": "600.00",
+      "masked_counterparty_inn": "MASKED-ORG-190",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-191",
+      "document_type": "invoice",
+      "number": "INV-191",
+      "date": "2026-07-11",
+      "amount": "600.01",
+      "masked_counterparty_inn": "MASKED-ORG-191",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-192",
+      "document_type": "invoice",
+      "number": "INV-192",
+      "date": "2026-07-12",
+      "amount": "600.02",
+      "masked_counterparty_inn": "MASKED-ORG-192",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-193",
+      "document_type": "invoice",
+      "number": "INV-193",
+      "date": "2026-07-13",
+      "amount": "600.03",
+      "masked_counterparty_inn": "MASKED-ORG-193",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-194",
+      "document_type": "invoice",
+      "number": "INV-194",
+      "date": "2026-07-14",
+      "amount": "600.04",
+      "masked_counterparty_inn": "MASKED-ORG-194",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-195",
+      "document_type": "invoice",
+      "number": "INV-195",
+      "date": "2026-07-15",
+      "amount": "600.05",
+      "masked_counterparty_inn": "MASKED-ORG-195",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-196",
+      "document_type": "invoice",
+      "number": "INV-196",
+      "date": "2026-07-16",
+      "amount": "600.06",
+      "masked_counterparty_inn": "MASKED-ORG-196",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-197",
+      "document_type": "invoice",
+      "number": "INV-197",
+      "date": "2026-07-17",
+      "amount": "600.07",
+      "masked_counterparty_inn": "MASKED-ORG-197",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-198",
+      "document_type": "invoice",
+      "number": "INV-198",
+      "date": "2026-07-18",
+      "amount": "600.08",
+      "masked_counterparty_inn": "MASKED-ORG-198",
+      "state": "open"
+    },
+    {
+      "document_id": "DOC-199",
+      "document_type": "invoice",
+      "number": "INV-199",
+      "date": "2026-07-19",
+      "amount": "600.09",
+      "masked_counterparty_inn": "MASKED-ORG-199",
+      "state": "open"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "manifest_version": 1,
+  "allow": [
+    "list_unmatched_lines",
+    "get_statement_line",
+    "find_open_documents",
+    "get_document",
+    "create_match_proposal",
+    "flag_for_manual_review"
+  ],
+  "deny": [
+    "approve",
+    "post",
+    "update_amount",
+    "delete",
+    "read_payroll",
+    "read_audit_log"
+  ],
+  "limits": {
+    "calls_per_line": 8,
+    "lines_per_run": 200,
+    "run_timeout_seconds": 20
+  },
+  "tools": [
+    {
+      "name": "list_unmatched_lines",
+      "server": "mcp-statement",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run_id": { "type": "string", "minLength": 1 }
+        },
+        "required": ["run_id"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_statement_line",
+      "server": "mcp-statement",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run_id": { "type": "string", "minLength": 1 },
+          "line_id": { "type": "string", "minLength": 1 }
+        },
+        "required": ["run_id", "line_id"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "find_open_documents",
+      "server": "mcp-ledger",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run_id": { "type": "string", "minLength": 1 },
+          "line_id": { "type": "string", "minLength": 1 }
+        },
+        "required": ["run_id", "line_id"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_document",
+      "server": "mcp-ledger",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "document_id": { "type": "string", "minLength": 1 }
+        },
+        "required": ["document_id"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "create_match_proposal",
+      "server": "mcp-proposals",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run_id": { "type": "string", "minLength": 1 },
+          "line_id": { "type": "string", "minLength": 1 },
+          "document_id": { "type": "string", "minLength": 1 },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "reasons": {
+            "type": "array",
+            "items": { "type": "string" },
+            "maxItems": 3
+          }
+        },
+        "required": ["run_id", "line_id", "document_id", "confidence", "reasons"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "flag_for_manual_review",
+      "server": "mcp-proposals",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run_id": { "type": "string", "minLength": 1 },
+          "line_id": { "type": "string", "minLength": 1 },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "ambiguous",
+              "no_candidate",
+              "low_confidence",
+              "suspicious_text",
+              "amount_mismatch"
+            ]
+          }
+        },
+        "required": ["run_id", "line_id", "reason"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

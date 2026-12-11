@@ -1,0 +1,9 @@
+services:
+  prototype:
+    build:
+      args:
+        INSTALL_ANTHROPIC: "1"
+    network_mode: bridge
+    environment:
+      MATCHING_AGENT_MODEL: anthropic
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?Set ANTHROPIC_API_KEY outside the repository}
