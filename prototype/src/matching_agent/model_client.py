@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from collections import Counter
 from decimal import Decimal
 from typing import Any
 
@@ -24,6 +25,11 @@ class DeterministicModelClient:
         purpose = line.purpose.casefold()
         purpose_tokens = _tokens(line.purpose)
         candidates: list[dict[str, object]] = []
+        open_type_counts = Counter(
+            document.document_type.casefold()
+            for document in documents
+            if document.state is DocumentState.OPEN
+        )
         for document in documents:
             if document.state is not DocumentState.OPEN:
                 continue
@@ -39,7 +45,11 @@ class DeterministicModelClient:
                 confidence = Decimal("0.99")
                 reason = "Назначение содержит номер документа"
             elif type_match:
-                confidence = Decimal("0.96")
+                confidence = (
+                    Decimal("0.70")
+                    if open_type_counts[type_text] > 1
+                    else Decimal("0.96")
+                )
                 reason = "Назначение содержит тип документа"
             else:
                 ratio = len(overlap) / max(len(document_tokens), 1)
