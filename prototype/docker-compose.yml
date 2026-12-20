@@ -1,0 +1,22 @@
+services:
+  prototype:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: matching-agent-prototype:local
+    user: "10001:10001"
+    read_only: true
+    network_mode: none
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 512m
+    cpus: 1.0
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    volumes:
+      - prototype-data:/app/data/runtime
+
+volumes:
+  prototype-data:
